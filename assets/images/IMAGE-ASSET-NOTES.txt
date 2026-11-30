@@ -1,0 +1,10 @@
+LOCAL IMAGE ASSETS
+All files in this folder are original SVG illustrations created for this offline-ready website package:
+- old-palapye.svg — Old Palapye heritage-site illustration
+- moremi-gorge.svg — Moremi Gorge / Tswapong landscape illustration
+- khama-rhino.svg — Rhino sanctuary wildlife illustration
+- pottery.svg — Traditional pottery illustration
+- dance.svg — Cultural dance illustration
+- tsodilo.svg — Tsodilo Hills landscape illustration
+
+These are illustrations, not photographs.
